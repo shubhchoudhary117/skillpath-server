@@ -1,0 +1,3426 @@
+{
+    "success": true,
+    "data": [
+        {
+            "type": "BATCH",
+            "typeId": "68f0997848b6fbf6327402ce",
+            "displayOrder": 1,
+            "typeInfo": {
+                "_id": "68f0997848b6fbf6327402ce",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 1,
+                "name": "REAL Test Series 11th JEE 2026 Phase 2",
+                "startDate": "2025-11-02T00:00:00.000Z",
+                "endDate": "2026-05-31T23:59:59.999Z",
+                "registrationStartDate": "2025-10-16T00:00:00.000Z",
+                "registrationEndDate": "2026-05-31T18:29:59.000Z",
+                "slug": "real-test-series-11th-jee-2026-phase-2-379741",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2026-05-30T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "INFINITY",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11 JEE",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "REAL Test Series 11th JEE 2026 Phase 2",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/785574fc-6c7d-4836-b807-03c6e50f1315.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "JEE 2026"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 2nd Nov’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 6999,
+                        "total": 3999,
+                        "discount": 43
+                    },
+                    "language": "BILINGUAL",
+                    "topTitle": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1e7e1e29-9c46-40ff-b6db-2f8df8e2d090.png",
+                        "primaryText": "Multiple plans inside:",
+                        "primaryBold": false,
+                        "secondaryText": "Infinity, Pro",
+                        "secondaryBold": true,
+                        "icontype": "IMAGE"
+                    },
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹3999# till 1st Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": true,
+                    "fbtPageTitle": "Items in Cart",
+                    "isAddonVisible": false,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-05-30T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/785574fc-6c7d-4836-b807-03c6e50f1315.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "JEE 2026",
+                        "target": "Class 11 JEE",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "comboItems": [],
+                    "previewImage": "694a2dc7af2a7991aec1360e",
+                    "previewImageUrl": "cdn5/5eb393ee95fab7468a79d189/ADMIN/aed85149-4be2-4dfe-844c-45e3ba65c868.png",
+                    "discount": 42.86326618088298,
+                    "sellingPrice": null,
+                    "offersCreatedAt": "2025-12-25T07:32:16.640Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694ce87f89eab3c4dee1fe89",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/7e5d7e60-5895-4ee1-9101-1221c8fe67b4.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Bilingual",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": false,
+                "byName": "For 11th JEE Aspirants",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb54c0c56610011d10202",
+                "fomoIcons": [
+                    "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/03ecac36-f70d-4748-b396-a3a57fcbb4fc.png"
+                ],
+                "link": "https://www.pw.live/study/batches/68f0997848b6fbf6327402ce/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "68c29adfe4160502fb279b09",
+            "displayOrder": 2,
+            "typeInfo": {
+                "_id": "68c29adfe4160502fb279b09",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 2,
+                "name": "Arjuna MHT-CET Fastrack 2026",
+                "startDate": "2025-10-13T00:00:00.000Z",
+                "endDate": "2026-06-30T23:59:59.999Z",
+                "registrationStartDate": "2025-09-11T00:00:00.000Z",
+                "registrationEndDate": "2026-06-10T18:29:59.000Z",
+                "slug": "arjuna-mht-cet-fastrack-2026-467302",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2026-01-30T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "State Exams",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "E_BATCH",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11 MHTCET",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Arjuna MHT-CET Fastrack 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/aaed007c-3b8e-43ca-9673-10cbed771ea0.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "School Preparation"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 13th Oct’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 3499,
+                        "total": 999,
+                        "discount": 71
+                    },
+                    "language": "BILINGUAL",
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹999# till 2nd Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": true,
+                    "fbtPageTitle": "Items in Cart",
+                    "isAddonVisible": false,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-01-30T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/aaed007c-3b8e-43ca-9673-10cbed771ea0.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "School Preparation",
+                        "target": "Class 11 MHTCET",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "discount": 28.57959416976279,
+                    "previewImage": "694c2244078234d067fea7ea",
+                    "previewImageUrl": "cdn1/5eb393ee95fab7468a79d189/3f345ed6-dcf5-4f2d-b5c7-0f4e65afafde.png",
+                    "sellingPrice": 999.2,
+                    "offersCreatedAt": "2025-12-24T18:00:14.789Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694c2244078234d067fea7ea",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/3f345ed6-dcf5-4f2d-b5c7-0f4e65afafde.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": false,
+                "isBatchPlusEnabled": false,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Bilingual",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "Targeted Batch for MHT-CET Class 11th Aspirants",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb54c0c56610011d10202",
+                "fomoIcons": [],
+                "link": "https://www.pw.live/study/batches/68c29adfe4160502fb279b09/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "676e4dee1ec923bc192f38c9",
+            "displayOrder": 3,
+            "typeInfo": {
+                "_id": "676e4dee1ec923bc192f38c9",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 3,
+                "name": "Arjuna JEE 2026",
+                "startDate": "2025-04-14T00:00:00.000Z",
+                "endDate": "2027-06-30T23:59:59.999Z",
+                "registrationStartDate": "2024-12-27T00:00:00.000Z",
+                "registrationEndDate": "2027-06-30T18:29:59.000Z",
+                "slug": "arjuna-jee-2026-700192",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2026-01-30T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "Non - Med",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "INFINITY",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11 JEE",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Arjuna JEE 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/d137ce79-7a28-4c3f-a985-2e2e9ada6277.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "JEE 2026"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 14th Apr’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 5600,
+                        "total": 2000,
+                        "discount": 64
+                    },
+                    "language": "HINGLISH",
+                    "topTitle": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1e7e1e29-9c46-40ff-b6db-2f8df8e2d090.png",
+                        "primaryText": "Multiple plans inside:",
+                        "primaryBold": false,
+                        "secondaryText": "Infinity, Pro",
+                        "secondaryBold": true,
+                        "icontype": "IMAGE"
+                    },
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹2000# till 1st Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": true,
+                    "fbtPageTitle": "Items in Cart",
+                    "fbtTitle": "PW Recommended Combos",
+                    "isAddonVisible": true,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-01-30T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": true,
+                    "isAIGuruEnabled": true,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/d137ce79-7a28-4c3f-a985-2e2e9ada6277.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "JEE 2026",
+                        "target": "Class 11 JEE",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "comboItems": [],
+                    "previewImage": "692870b033452a65312206c3",
+                    "previewImageUrl": "cdn1/5eb393ee95fab7468a79d189/61e8fafe-0891-4741-a76d-b3f7dedae5b7.png",
+                    "discount": 10.728571428571431,
+                    "sellingPrice": 2000.2,
+                    "offersCreatedAt": "2025-12-24T14:57:55.828Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "692870b033452a65312206c3",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/61e8fafe-0891-4741-a76d-b3f7dedae5b7.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Hinglish",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "For Jee Aspirants",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb54c0c56610011d10202",
+                "fomoIcons": [
+                    "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/8f027ea1-da57-470b-a312-42234b64ee7d.png"
+                ],
+                "link": "https://www.pw.live/study/batches/676e4dee1ec923bc192f38c9/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "6779499192a5a811765a4176",
+            "displayOrder": 4,
+            "typeInfo": {
+                "_id": "6779499192a5a811765a4176",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 4,
+                "name": "Arjuna JEE Gujarati 2026",
+                "startDate": "2025-05-12T00:00:00.000Z",
+                "endDate": "2027-05-31T23:59:59.999Z",
+                "registrationStartDate": "2025-01-04T00:00:00.000Z",
+                "registrationEndDate": "2027-05-31T18:29:59.000Z",
+                "slug": "arjuna-jee-gujarati-2026-628533",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2025-12-30T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "State Exams",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "INFINITY",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Arjuna JEE Gujarati 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/a49879e2-cc4d-458f-9780-ecef3017dbcb.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "School Preparation"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 12th May’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 4500,
+                        "total": 999,
+                        "discount": 78
+                    },
+                    "language": "ગુજરાતી",
+                    "topTitle": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1e7e1e29-9c46-40ff-b6db-2f8df8e2d090.png",
+                        "primaryText": "Multiple plans inside:",
+                        "primaryBold": false,
+                        "secondaryText": "Infinity, Pro",
+                        "secondaryBold": true,
+                        "icontype": "IMAGE"
+                    },
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹999# till 2nd Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": false,
+                    "fbtPageTitle": "Items in Cart",
+                    "fbtTitle": "PW Recommended Combos",
+                    "isAddonVisible": true,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2025-12-30T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/a49879e2-cc4d-458f-9780-ecef3017dbcb.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "School Preparation",
+                        "target": "Class 11",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "discount": 15.577777777777778,
+                    "previewImage": "694c2245078234d067fea7f2",
+                    "previewImageUrl": "cdn1/5eb393ee95fab7468a79d189/5cfdfdf2-6b86-4756-8c88-4992f6ec4577.png",
+                    "sellingPrice": 999.2,
+                    "offersCreatedAt": "2025-12-24T18:00:14.791Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694c2245078234d067fea7f2",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/5cfdfdf2-6b86-4756-8c88-4992f6ec4577.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Gujrati",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "Targeted batch for JEE and Gujarati 11 state board students",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb54c0c56610011d10202",
+                "fomoIcons": [
+                    "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/9f730367-7bca-4916-b6b6-d3e57179a949.png"
+                ],
+                "link": "https://www.pw.live/study/batches/6779499192a5a811765a4176/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "677956b4471eac719efef274",
+            "displayOrder": 5,
+            "typeInfo": {
+                "_id": "677956b4471eac719efef274",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE",
+                    "SCHOOL_PREPARATION"
+                ],
+                "displayOrder": 5,
+                "name": "Arjuna MHTCET 2026",
+                "startDate": "2025-05-19T00:00:00.000Z",
+                "endDate": "2027-05-31T23:59:59.999Z",
+                "registrationStartDate": "2025-01-04T00:00:00.000Z",
+                "registrationEndDate": "2027-05-31T18:29:59.000Z",
+                "slug": "arjuna-mhtcet-2026-077199",
+                "class": "11",
+                "examYear": "2024",
+                "classEndDate": "2025-12-30T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "State Exams",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "INFINITY",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11 MHTCET",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Arjuna MHTCET 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/a7a13463-b2fe-4e86-986a-b962d9450ff5.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "School Preparation"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 19th May’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 4500,
+                        "total": 999,
+                        "discount": 78
+                    },
+                    "language": "BILINGUAL",
+                    "topTitle": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1e7e1e29-9c46-40ff-b6db-2f8df8e2d090.png",
+                        "primaryText": "Multiple plans inside:",
+                        "primaryBold": false,
+                        "secondaryText": "Infinity, Pro",
+                        "secondaryBold": true,
+                        "icontype": "IMAGE"
+                    },
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹999# till 2nd Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": false,
+                    "fbtPageTitle": "Items in Cart",
+                    "fbtTitle": "PW Recommended Combos",
+                    "isAddonVisible": true,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2025-12-30T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/a7a13463-b2fe-4e86-986a-b962d9450ff5.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "School Preparation",
+                        "target": "Class 11 MHTCET",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "discount": 15.577777777777778,
+                    "previewImage": "694c2243078234d067fea7de",
+                    "previewImageUrl": "cdn1/5eb393ee95fab7468a79d189/97600da0-d40c-41fc-8a83-08dd13e5e277.png",
+                    "sellingPrice": 999.2,
+                    "offersCreatedAt": "2025-12-24T18:00:14.789Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694c2243078234d067fea7de",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/97600da0-d40c-41fc-8a83-08dd13e5e277.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "IIT-JEE",
+                        "SCHOOL_PREPARATION"
+                    ],
+                    "language": "Bilingual",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "Targeted batch for Maharashtra state board and MHTCET Students",
+                "meta": [
+                    {
+                        "key": "No. of classes",
+                        "value": "100+",
+                        "displayOrder": 1,
+                        "isDescription": false
+                    },
+                    {
+                        "key": "No of DPP",
+                        "value": "100+",
+                        "displayOrder": 2,
+                        "isDescription": false
+                    },
+                    {
+                        "key": "No. of Test",
+                        "value": "Min. 35  (Once in 2 weeks +Monthly One Mega Test)",
+                        "displayOrder": 3,
+                        "isDescription": false
+                    }
+                ],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb54c0c56610011d10202",
+                "fomoIcons": [
+                    "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/bd7c5f32-8dea-4332-aeee-3d4728fadd57.png"
+                ],
+                "link": "https://www.pw.live/study/batches/677956b4471eac719efef274/batch-overview"
+            }
+        },
+        {
+            "type": "GENERIC_WIDGET",
+            "isRecommended": false,
+            "displayOrder": 6,
+            "title": "Saarthi",
+            "iconWeb": null,
+            "status": "Active",
+            "backgroundImage": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/4dc4363a-4286-431e-a6b2-867c1376f206.png",
+            "backgroundImageWeb": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/db9e4e7d-2539-4f26-ad7b-03b685d34650.png",
+            "imageWeb": null,
+            "isNewVariant": false,
+            "data": [
+                {
+                    "type": "GENERIC",
+                    "displayOrder": 1,
+                    "title": "Saarthi",
+                    "description": "Limited Slots !",
+                    "iconWeb": null,
+                    "status": "Active",
+                    "backgroundImageWeb": null,
+                    "imageWeb": null,
+                    "tag": "6 Months",
+                    "meta": [
+                        {
+                            "imageKey": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/b0690037-1c73-4193-a04f-1d0ba2d29557.svg",
+                            "text": "1:1 Doubt Solving with Saarthi Teachers"
+                        },
+                        {
+                            "imageKey": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/b0690037-1c73-4193-a04f-1d0ba2d29557.svg",
+                            "text": "Dedicated Teachers for PCM"
+                        },
+                        {
+                            "imageKey": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/b0690037-1c73-4193-a04f-1d0ba2d29557.svg",
+                            "text": "Live Support 3 PM – 12 AM (Mon-Sat)"
+                        },
+                        {
+                            "imageKey": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/b0690037-1c73-4193-a04f-1d0ba2d29557.svg",
+                            "text": "6+1 Months Free till JEE Advanced 2026"
+                        }
+                    ],
+                    "buttonInfo": {
+                        "buttonText": "Buy Now",
+                        "buttonColor": "#000000",
+                        "redirectionLink": "http://www.pw.live/?type=batch-detail&batchId=68ede35e78559c7204856f4c",
+                        "redirectionLinkType": "DEEP"
+                    },
+                    "isNewVariant": false
+                }
+            ]
+        },
+        {
+            "type": "BATCH",
+            "typeId": "6848346dafea37477b05068f",
+            "displayOrder": 7,
+            "typeInfo": {
+                "_id": "6848346dafea37477b05068f",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "BOARD_EXAM"
+                ],
+                "displayOrder": 7,
+                "name": "Uday Maharashtra (Class 11th) 2026",
+                "startDate": "2025-07-14T00:00:00.000Z",
+                "endDate": "2027-05-31T23:59:59.999Z",
+                "registrationStartDate": "2025-06-10T00:00:00.000Z",
+                "registrationEndDate": "2026-05-31T18:29:59.000Z",
+                "slug": "uday-maharashtra--class-11th--2026-070812",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2026-01-28T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "State Exams",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "E_BATCH",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Uday Maharashtra (Class 11th) 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/0f4da1ef-e0b3-4a0a-a3c3-89c67e228250.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "School Preparation"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 14th Jul’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 4400,
+                        "total": 999,
+                        "discount": 77
+                    },
+                    "language": "BILINGUAL",
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹999# till 2nd Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "isPremium": false,
+                    "fbtPageTitle": "Items in Cart",
+                    "isAddonVisible": true,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-01-28T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/0f4da1ef-e0b3-4a0a-a3c3-89c67e228250.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "School Preparation",
+                        "target": "Class 11",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "discount": 36.38181818181819,
+                    "previewImage": "694c2244078234d067fea7e2",
+                    "previewImageUrl": "cdn1/5eb393ee95fab7468a79d189/53f5153d-3cdd-4d87-a000-af85ea27a8ec.png",
+                    "sellingPrice": 999.2,
+                    "offersCreatedAt": "2025-12-24T18:00:14.789Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694c2244078234d067fea7e2",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/53f5153d-3cdd-4d87-a000-af85ea27a8ec.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": false,
+                "isBatchPlusEnabled": false,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "BOARD_EXAM"
+                    ],
+                    "language": "Bilingual",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "Targeted batch for Maharashtra 11th state board  Students",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "68493d3eba136a96fdacacf6",
+                "fomoIcons": [],
+                "link": "https://www.pw.live/study/batches/6848346dafea37477b05068f/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "68e749097bbb12f648f52b20",
+            "displayOrder": 8,
+            "typeInfo": {
+                "_id": "68e749097bbb12f648f52b20",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 8,
+                "name": "Arjuna JEE Plus 2026",
+                "startDate": "2025-11-10T00:00:00.000Z",
+                "endDate": "2027-06-30T23:59:59.999Z",
+                "registrationStartDate": "2025-10-09T00:00:00.000Z",
+                "registrationEndDate": "2030-06-30T18:29:59.000Z",
+                "slug": "arjuna-jee-plus-2026-319890",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2026-02-14T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "Non - Med",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "INFINITY",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11 JEE",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Arjuna JEE Plus 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/820485cb-32ff-4867-a820-494af2ecfbff.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "JEE 2026"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 10th Nov’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 4800,
+                        "total": 2000,
+                        "discount": 58
+                    },
+                    "language": "HINGLISH",
+                    "topTitle": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1e7e1e29-9c46-40ff-b6db-2f8df8e2d090.png",
+                        "primaryText": "Multiple plans inside:",
+                        "primaryBold": false,
+                        "secondaryText": "Infinity, Pro",
+                        "secondaryBold": true,
+                        "icontype": "IMAGE"
+                    },
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹2000# till 1st Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "isPremium": true,
+                    "fbtPageTitle": "Items in Cart",
+                    "fbtTitle": "PW Recommended Combos",
+                    "isAddonVisible": false,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-02-14T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/820485cb-32ff-4867-a820-494af2ecfbff.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "JEE 2026",
+                        "target": "Class 11 JEE",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "discount": 27.0834,
+                    "previewImage": "6915f6d98f7608975b55882a",
+                    "previewImageUrl": "cdn1/5eb393ee95fab7468a79d189/262dffa1-2810-4f2c-b3fa-91d0537765fe.png",
+                    "sellingPrice": 2000.2,
+                    "offersCreatedAt": "2025-12-24T14:57:55.829Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "6915f6d98f7608975b55882a",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/262dffa1-2810-4f2c-b3fa-91d0537765fe.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Hinglish",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": false,
+                "byName": "For Jee Aspirants",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb54c0c56610011d10202",
+                "fomoIcons": [
+                    "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/11e19c0d-1922-49c6-ab37-2428e3d63433.png"
+                ],
+                "link": "https://www.pw.live/study/batches/68e749097bbb12f648f52b20/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "678a0324dab28c8848cc026f",
+            "displayOrder": 9,
+            "typeInfo": {
+                "_id": "678a0324dab28c8848cc026f",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 9,
+                "name": "Arjuna JEE 2.0 2026",
+                "startDate": "2025-05-26T00:00:00.000Z",
+                "endDate": "2027-06-30T23:59:59.999Z",
+                "registrationStartDate": "2025-01-17T00:00:00.000Z",
+                "registrationEndDate": "2027-06-30T18:29:59.000Z",
+                "slug": "arjuna-jee-2-0-2026-337037",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2026-02-09T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "Non - Med",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "INFINITY",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11 JEE",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Arjuna JEE 2.0 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/9658c075-d37b-4153-842d-b658382e80a0.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "JEE 2026"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 26th May’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 5300,
+                        "total": 2000,
+                        "discount": 62
+                    },
+                    "language": "HINGLISH",
+                    "topTitle": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1e7e1e29-9c46-40ff-b6db-2f8df8e2d090.png",
+                        "primaryText": "Multiple plans inside:",
+                        "primaryBold": false,
+                        "secondaryText": "Infinity, Pro",
+                        "secondaryBold": true,
+                        "icontype": "IMAGE"
+                    },
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹2000# till 1st Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": true,
+                    "fbtPageTitle": "Items in Cart",
+                    "fbtTitle": "PW Recommended Combos",
+                    "isAddonVisible": true,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-02-09T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": true,
+                    "isAIGuruEnabled": true,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/9658c075-d37b-4153-842d-b658382e80a0.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "JEE 2026",
+                        "target": "Class 11 JEE",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "comboItems": [],
+                    "discount": 7.543396226415097,
+                    "offersCreatedAt": "2025-12-24T14:57:55.828Z",
+                    "sellingPrice": 2000.2,
+                    "previewImage": "694c020e3b9aba18341bc6db",
+                    "previewImageUrl": "cdn5/5eb393ee95fab7468a79d189/ADMIN/296e9fef-24fc-4160-9184-cbfb59236409.png",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694c020e3b9aba18341bc6db",
+                    "name": "file.png",
+                    "baseUrl": "https://static.pw.live/",
+                    "key": "5eb393ee95fab7468a79d189/ADMIN/296e9fef-24fc-4160-9184-cbfb59236409.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Hinglish",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "For JEE Aspirants",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb54c0c56610011d10202",
+                "fomoIcons": [
+                    "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1a4fc8c5-e22b-47f0-984b-3dc00c3542d1.png"
+                ],
+                "link": "https://www.pw.live/study/batches/678a0324dab28c8848cc026f/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "68c296f0d4adeef3f9aca026",
+            "displayOrder": 10,
+            "typeInfo": {
+                "_id": "68c296f0d4adeef3f9aca026",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 10,
+                "name": "Lakshya  MHT-CET Fastrack 2026",
+                "startDate": "2025-10-06T00:00:00.000Z",
+                "endDate": "2026-06-30T23:59:59.999Z",
+                "registrationStartDate": "2025-09-11T00:00:00.000Z",
+                "registrationEndDate": "2026-06-30T18:29:59.000Z",
+                "slug": "lakshya-mht-cet-fastrack-2026-589536",
+                "class": "12+",
+                "examYear": "2025",
+                "classEndDate": "2026-02-13T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "State Exams",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "E_BATCH",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 12 MHTCET",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Lakshya  MHT-CET Fastrack 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/179105e2-bec9-40b1-ad0d-70bace457780.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "MHTCET 2026"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 6th Oct’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 3499,
+                        "total": 1499,
+                        "discount": 57
+                    },
+                    "language": "BILINGUAL",
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹1499# till 2nd Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": true,
+                    "fbtPageTitle": "Items in Cart",
+                    "isAddonVisible": false,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-02-13T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/179105e2-bec9-40b1-ad0d-70bace457780.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "MHTCET 2026",
+                        "target": "Class 12 MHTCET",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "discount": 28.57959416976279,
+                    "previewImage": "694c2243078234d067fea7dc",
+                    "previewImageUrl": "cdn1/5eb393ee95fab7468a79d189/ec9a89f9-e152-4d30-a6ac-d3a326ca1382.png",
+                    "sellingPrice": 1499.2,
+                    "offersCreatedAt": "2025-12-24T18:00:14.789Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694c2243078234d067fea7dc",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/ec9a89f9-e152-4d30-a6ac-d3a326ca1382.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": false,
+                "isBatchPlusEnabled": false,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "12+",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Bilingual",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "Targeted Batch for MHT-CET Class 12th Aspirants",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb98b12c7990011691816",
+                "fomoIcons": [],
+                "link": "https://www.pw.live/study/batches/68c296f0d4adeef3f9aca026/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "684116f25f2363db80785687",
+            "displayOrder": 11,
+            "typeInfo": {
+                "_id": "684116f25f2363db80785687",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 11,
+                "name": "Lakshya MHTCET 2.0 2026",
+                "startDate": "2025-06-30T00:00:00.000Z",
+                "endDate": "2026-05-31T23:59:59.999Z",
+                "registrationStartDate": "2025-06-05T00:00:00.000Z",
+                "registrationEndDate": "2026-05-31T18:29:59.000Z",
+                "slug": "lakshya-mhtcet-2-0-2026-697497",
+                "class": "12",
+                "examYear": "2025",
+                "classEndDate": "2025-12-30T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "State Exams",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "INFINITY",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 12 MHTCET",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Lakshya MHTCET 2.0 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/a1d8df3f-7f5a-4c85-bd26-f27b7657842c.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "MHTCET 2026"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 30th Jun’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 4500,
+                        "total": 999,
+                        "discount": 78
+                    },
+                    "language": "BILINGUAL",
+                    "topTitle": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1e7e1e29-9c46-40ff-b6db-2f8df8e2d090.png",
+                        "primaryText": "Multiple plans inside:",
+                        "primaryBold": false,
+                        "secondaryText": "Infinity, Pro",
+                        "secondaryBold": true,
+                        "icontype": "IMAGE"
+                    },
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹999# till 2nd Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": false,
+                    "fbtPageTitle": "Items in Cart",
+                    "isAddonVisible": false,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2025-12-30T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/a1d8df3f-7f5a-4c85-bd26-f27b7657842c.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "MHTCET 2026",
+                        "target": "Class 12 MHTCET",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "discount": 22.240000000000002,
+                    "previewImage": "694c2244078234d067fea7e4",
+                    "previewImageUrl": "cdn1/5eb393ee95fab7468a79d189/ac901133-ec08-4baf-b83b-f11545ae6238.png",
+                    "sellingPrice": 999.2,
+                    "offersCreatedAt": "2025-12-24T18:00:14.789Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694c2244078234d067fea7e4",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/ac901133-ec08-4baf-b83b-f11545ae6238.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "12",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Bilingual",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "Targeted batch for Maharashtra state board and MHTCET Students",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "671f6358b803835fc481b3e5",
+                "fomoIcons": [
+                    "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/584cd932-5581-46b9-ab63-457955e14e8c.png"
+                ],
+                "link": "https://www.pw.live/study/batches/684116f25f2363db80785687/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "678a0325c1d3c4e8d532b474",
+            "displayOrder": 12,
+            "typeInfo": {
+                "_id": "678a0325c1d3c4e8d532b474",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 12,
+                "name": "Arjuna JEE 4.0 2026",
+                "startDate": "2025-09-15T00:00:00.000Z",
+                "endDate": "2027-06-30T23:59:59.999Z",
+                "registrationStartDate": "2025-01-17T00:00:00.000Z",
+                "registrationEndDate": "2027-06-30T18:29:59.000Z",
+                "slug": "arjuna-jee-4-0-2026-524137",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2026-02-14T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "Non - Med",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "INFINITY",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11 JEE",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Arjuna JEE 4.0 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1984349a-f2f3-4338-9d37-b3f8e12ef2d3.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "JEE 2026"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 15th Sep’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 4600,
+                        "total": 2000,
+                        "discount": 57
+                    },
+                    "language": "HINGLISH",
+                    "topTitle": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1e7e1e29-9c46-40ff-b6db-2f8df8e2d090.png",
+                        "primaryText": "Multiple plans inside:",
+                        "primaryBold": false,
+                        "secondaryText": "Infinity, Pro",
+                        "secondaryBold": true,
+                        "icontype": "IMAGE"
+                    },
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹2000# till 1st Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": true,
+                    "defaultFbt": "68bfcc02c9f168b56e240430",
+                    "fbtPageTitle": "Items in Cart",
+                    "fbtTitle": "PW Recommended Combos",
+                    "isAddonVisible": true,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-02-14T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1984349a-f2f3-4338-9d37-b3f8e12ef2d3.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "JEE 2026",
+                        "target": "Class 11 JEE",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "comboItems": [],
+                    "discount": 13.039130434782612,
+                    "offersCreatedAt": "2025-12-24T14:57:55.829Z",
+                    "sellingPrice": 2000.2,
+                    "previewImage": "694c02ca311cfd672fe0832c",
+                    "previewImageUrl": "cdn5/5eb393ee95fab7468a79d189/ADMIN/6adbd109-e7b2-4d02-b0eb-fbfcdc4609e7.png",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694c02ca311cfd672fe0832c",
+                    "name": "file.png",
+                    "baseUrl": "https://static.pw.live/",
+                    "key": "5eb393ee95fab7468a79d189/ADMIN/6adbd109-e7b2-4d02-b0eb-fbfcdc4609e7.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Hinglish",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "For JEE Aspirants",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb54c0c56610011d10202",
+                "fomoIcons": [
+                    "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/e8ccb602-22ba-4f17-855e-10ec7b3302fd.png"
+                ],
+                "link": "https://www.pw.live/study/batches/678a0325c1d3c4e8d532b474/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "6887790661b6d41d62506ba1",
+            "displayOrder": 13,
+            "typeInfo": {
+                "_id": "6887790661b6d41d62506ba1",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 13,
+                "name": "Power Batch : Arjuna JEE 2027 (J1151AB)",
+                "startDate": "2025-08-18T00:00:00.000Z",
+                "endDate": "2027-07-14T23:59:59.999Z",
+                "registrationStartDate": "2025-07-28T00:00:00.000Z",
+                "registrationEndDate": "2026-03-31T18:29:59.000Z",
+                "slug": "power-batch---arjuna-jee-2027--j1151ab--956237",
+                "class": "11",
+                "examYear": "2027",
+                "classEndDate": "2027-01-14T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "VP Live",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "POWER_BATCH",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11 JEE",
+                    "buttonInfo": {
+                        "redirectionPage": "DESCRIPTION",
+                        "buttonText": "Explore"
+                    },
+                    "name": "Power Batch : Arjuna JEE 2027 (J1151AB)",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1a6a6bed-11db-4c87-93de-6a323e78fa7e.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        },
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/63a03201-376e-4091-a076-333f38c9929a.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        },
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/370d8793-2b68-4a89-88f1-85f41ed5bd78.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        },
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/b5a4bc3e-ac93-4c84-920e-87eb30b20cf6.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        },
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/47c04045-1203-40d1-af8d-4e677a6b82ae.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "JEE 2027"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 18th Aug’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "AUTO",
+                    "fees": {
+                        "total": 5000,
+                        "priceLabel": "For Registration",
+                        "planId": "68877d03e1a1b8e6fc2043bf"
+                    },
+                    "language": "HINGLISH",
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": true,
+                    "isEndDateEnabled": true,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "isPremium": false,
+                    "classroomVideoPlayer": "premium_player",
+                    "videoMode": "pentab",
+                    "fbtPageTitle": "Items in Cart",
+                    "isAddonVisible": false,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2027-01-14T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": false,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "tagImage": "Trending",
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1a6a6bed-11db-4c87-93de-6a323e78fa7e.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            },
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/63a03201-376e-4091-a076-333f38c9929a.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            },
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/370d8793-2b68-4a89-88f1-85f41ed5bd78.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            },
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/b5a4bc3e-ac93-4c84-920e-87eb30b20cf6.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            },
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/47c04045-1203-40d1-af8d-4e677a6b82ae.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "JEE 2027",
+                        "target": "Class 11 JEE",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "comboItems": [],
+                    "previewImage": "690328074870bc51bf22ff3e",
+                    "previewImageUrl": "cdn5/5eb393ee95fab7468a79d189/ADMIN/b1eed588-5a9d-4b7b-8a74-9c740b30c103.png",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "690328074870bc51bf22ff3e",
+                    "name": "file.png",
+                    "baseUrl": "https://static.pw.live/",
+                    "key": "5eb393ee95fab7468a79d189/ADMIN/b1eed588-5a9d-4b7b-8a74-9c740b30c103.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": false,
+                "masterBatchId": "6887775507146bf6346fb046",
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Hinglish",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "SMALL_COHORT",
+                "markedAsNew": false,
+                "byName": "Power Batch : Arjuna (1.5 Year Program) JEE",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb54c0c56610011d10202",
+                "fomoIcons": [],
+                "link": "https://www.pw.live/study/batches/6887790661b6d41d62506ba1/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "68e89fea33dece05c063f8c6",
+            "displayOrder": 14,
+            "typeInfo": {
+                "_id": "68e89fea33dece05c063f8c6",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "BOARD_EXAM"
+                ],
+                "displayOrder": 14,
+                "name": "Power Batch : AI Verse (Complete Learning of AI)",
+                "startDate": "2025-12-15T00:00:00.000Z",
+                "endDate": "2026-12-31T23:59:59.999Z",
+                "registrationStartDate": "2025-10-10T00:00:00.000Z",
+                "registrationEndDate": "2026-03-31T18:29:59.000Z",
+                "slug": "power-batch---ai-verse--complete-learning-of-ai--278853",
+                "class": "12",
+                "examYear": "2026",
+                "classEndDate": "2026-03-30T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "VP Live",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "POWER_BATCH",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Skill + Professional Level",
+                    "buttonInfo": {
+                        "redirectionPage": "DESCRIPTION",
+                        "buttonText": "Explore"
+                    },
+                    "name": "Power Batch : AI Verse (Complete Learning of AI)",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/cba7c47b-8be5-4003-b3de-d098a462c905.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        },
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/595458cd-ba38-4c16-bc72-282bde8bcaf7.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        },
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/8c7c2113-9f43-47c2-aa7a-5f6b8716477b.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        },
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/b1711204-924a-46b4-8486-58d5bc2599c9.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        },
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/bd2ef556-8c69-44c8-a592-93c1864fabf4.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "Certification"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 15th Dec’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "AUTO",
+                    "fees": {
+                        "total": 18000,
+                        "priceLabel": "For Registration",
+                        "planId": "68e8e43e45ddf57d8ec82640"
+                    },
+                    "language": "HINGLISH",
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": true,
+                    "isEndDateEnabled": true,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": true,
+                    "classroomVideoPlayer": "premium_player",
+                    "videoMode": "pentab",
+                    "fbtPageTitle": "Items in Cart",
+                    "isAddonVisible": false,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-03-30T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "tagImage": "Trending",
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/cba7c47b-8be5-4003-b3de-d098a462c905.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            },
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/595458cd-ba38-4c16-bc72-282bde8bcaf7.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            },
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/8c7c2113-9f43-47c2-aa7a-5f6b8716477b.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            },
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/b1711204-924a-46b4-8486-58d5bc2599c9.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            },
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/bd2ef556-8c69-44c8-a592-93c1864fabf4.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "Certification",
+                        "target": "Skill + Professional Level",
+                        "descriptionPointers": null,
+                        "backgroundImage": null
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "comboItems": [],
+                    "previewImage": "68ea1f98da61c9b88714c234",
+                    "previewImageUrl": "cdn5/5eb393ee95fab7468a79d189/ADMIN/1803e5bd-ed54-4632-ab26-26eae0b87ee8.png",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "68ea1f98da61c9b88714c234",
+                    "name": "file.png",
+                    "baseUrl": "https://static.pw.live/",
+                    "key": "5eb393ee95fab7468a79d189/ADMIN/1803e5bd-ed54-4632-ab26-26eae0b87ee8.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": false,
+                "isBatchPlusEnabled": false,
+                "masterBatchId": "68e89e68723656877b1e8d00",
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "12",
+                    "exam": [
+                        "BOARD_EXAM"
+                    ],
+                    "language": "Hinglish",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "SMALL_COHORT",
+                "markedAsNew": false,
+                "byName": "Power Batch : AI Verse (Complete Learning of AI)",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634ff38121afb100182752f0",
+                "fomoIcons": [],
+                "link": "https://www.pw.live/study/batches/68e89fea33dece05c063f8c6/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "688e408c92b36f2d2b957c1b",
+            "displayOrder": 15,
+            "typeInfo": {
+                "_id": "688e408c92b36f2d2b957c1b",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 15,
+                "name": "REAL Test Series 11th JEE 2026",
+                "startDate": "2025-08-02T00:00:00.000Z",
+                "endDate": "2026-05-31T23:59:59.999Z",
+                "registrationStartDate": "2025-08-02T00:00:00.000Z",
+                "registrationEndDate": "2026-05-31T18:29:59.000Z",
+                "slug": "real-test-series-11th-jee-2026-711525",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2026-05-30T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "REAL_TEST",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "INFINITY",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11 JEE",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "REAL Test Series 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69f99aa6-1911-4ec2-a9e4-6851e0dc7e56.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "JEE 2026"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 2nd Aug’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 6999,
+                        "total": 2999,
+                        "discount": 57
+                    },
+                    "language": "BILINGUAL",
+                    "topTitle": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1e7e1e29-9c46-40ff-b6db-2f8df8e2d090.png",
+                        "primaryText": "Multiple plans inside:",
+                        "primaryBold": false,
+                        "secondaryText": "Infinity, Pro",
+                        "secondaryBold": true,
+                        "icontype": "IMAGE"
+                    },
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹2999# till 1st Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": false,
+                    "fbtPageTitle": "Items in Cart",
+                    "isAddonVisible": false,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-05-30T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69f99aa6-1911-4ec2-a9e4-6851e0dc7e56.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "JEE 2026",
+                        "target": "Class 11 JEE",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "comboItems": [],
+                    "previewImage": "692e80376d8c1ed3d9a53fb7",
+                    "previewImageUrl": "cdn5/5eb393ee95fab7468a79d189/ADMIN/56f882b8-bc5f-49ed-a093-2d89ba1f686c.png",
+                    "discount": 57.14816402343192,
+                    "sellingPrice": 2999.2,
+                    "offersCreatedAt": "2025-12-25T07:32:16.640Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694ce87f89eab3c4dee1fe8b",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/9e25d9c6-0f8b-4935-ac70-91cd240788ab.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Bilingual",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "For 11th JEE Aspirants",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb54c0c56610011d10202",
+                "fomoIcons": [
+                    "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/b23c3495-b0fd-4cd3-a675-3d448b981310.png"
+                ],
+                "link": "https://www.pw.live/study/batches/688e408c92b36f2d2b957c1b/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "678a1c6c984a0ff1ae00a142",
+            "displayOrder": 16,
+            "typeInfo": {
+                "_id": "678a1c6c984a0ff1ae00a142",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 16,
+                "name": "Arjuna JEE 3.0 2026",
+                "startDate": "2025-07-14T00:00:00.000Z",
+                "endDate": "2027-06-30T23:59:59.999Z",
+                "registrationStartDate": "2025-01-17T00:00:00.000Z",
+                "registrationEndDate": "2027-06-30T18:29:59.000Z",
+                "slug": "arjuna-jee-3-0-2026-541079",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2026-02-09T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "Non - Med",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "INFINITY",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11 JEE",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Arjuna JEE 3.0 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/057ecd58-6e22-4d93-bd82-6a72969d1c10.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "JEE 2026"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 14th Jul’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 5000,
+                        "total": 2000,
+                        "discount": 60
+                    },
+                    "language": "HINGLISH",
+                    "topTitle": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1e7e1e29-9c46-40ff-b6db-2f8df8e2d090.png",
+                        "primaryText": "Multiple plans inside:",
+                        "primaryBold": false,
+                        "secondaryText": "Infinity, Pro",
+                        "secondaryBold": true,
+                        "icontype": "IMAGE"
+                    },
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹2000# till 1st Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": true,
+                    "defaultFbt": "68675e490eeef1c3d92cc47b",
+                    "fbtPageTitle": "Items in Cart",
+                    "fbtTitle": "PW Recommended Combos",
+                    "isAddonVisible": true,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-02-09T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": true,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/057ecd58-6e22-4d93-bd82-6a72969d1c10.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "JEE 2026",
+                        "target": "Class 11 JEE",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "comboItems": [],
+                    "discount": 9.996000000000002,
+                    "offersCreatedAt": "2025-12-24T14:57:55.828Z",
+                    "sellingPrice": 2000.2,
+                    "previewImage": "694c0292dd4126614c75300c",
+                    "previewImageUrl": "cdn5/5eb393ee95fab7468a79d189/ADMIN/84a04cc8-d147-408b-b5a0-5c1840b11212.png",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694c0292dd4126614c75300c",
+                    "name": "file.png",
+                    "baseUrl": "https://static.pw.live/",
+                    "key": "5eb393ee95fab7468a79d189/ADMIN/84a04cc8-d147-408b-b5a0-5c1840b11212.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Hinglish",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "For JEE Aspirants",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb54c0c56610011d10202",
+                "fomoIcons": [
+                    "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/0c428bbe-4d1c-481b-af40-6d327f6e07b4.png"
+                ],
+                "link": "https://www.pw.live/study/batches/678a1c6c984a0ff1ae00a142/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "68a313c14599fba455b51b6f",
+            "displayOrder": 17,
+            "typeInfo": {
+                "_id": "68a313c14599fba455b51b6f",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "SCHOOL_PREPARATION"
+                ],
+                "displayOrder": 17,
+                "name": "Arjuna 2.0 HS Bangla (Sem 2) 2026",
+                "startDate": "2025-09-23T00:00:00.000Z",
+                "endDate": "2026-05-31T23:59:59.999Z",
+                "registrationStartDate": "2025-08-18T00:00:00.000Z",
+                "registrationEndDate": "2026-05-31T18:29:59.000Z",
+                "slug": "arjuna-2-0-hs-bangla--sem-2--2026-645227",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2026-01-30T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "State Exams",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "E_BATCH",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Arjuna 2.0 HS Bangla (Sem 2) 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/df86437b-d9d6-4814-a2d7-36362a3cd166.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "School Preparation"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 23rd Sep’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 2500,
+                        "total": 599,
+                        "discount": 76
+                    },
+                    "language": "বাংলা",
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹599# till 2nd Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": true,
+                    "fbtPageTitle": "Items in Cart",
+                    "isAddonVisible": false,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-01-30T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/df86437b-d9d6-4814-a2d7-36362a3cd166.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "School Preparation",
+                        "target": "Class 11",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "discount": 52.04,
+                    "previewImage": "694c2241078234d067fea7c6",
+                    "previewImageUrl": "cdn1/5eb393ee95fab7468a79d189/6c33faef-da4d-47c3-b97b-cb0aeaa6b250.png",
+                    "sellingPrice": 599.2,
+                    "offersCreatedAt": "2025-12-24T18:00:14.792Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694c2241078234d067fea7c6",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/6c33faef-da4d-47c3-b97b-cb0aeaa6b250.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": false,
+                "isBatchPlusEnabled": false,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "SCHOOL_PREPARATION"
+                    ],
+                    "language": "Bangla",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "Targeted batch for Bangla 11th boards",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "68493f7b25931d10e8318a63",
+                "fomoIcons": [],
+                "link": "https://www.pw.live/study/batches/68a313c14599fba455b51b6f/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "687a3c90480b37c210e41c6a",
+            "displayOrder": 18,
+            "typeInfo": {
+                "_id": "687a3c90480b37c210e41c6a",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "NDA"
+                ],
+                "displayOrder": 18,
+                "name": "UDAY NDA FOUNDATION 2.0 2026",
+                "startDate": "2025-08-11T00:00:00.000Z",
+                "endDate": "2026-09-30T23:59:59.999Z",
+                "registrationStartDate": "2025-07-18T00:00:00.000Z",
+                "registrationEndDate": "2026-09-30T18:29:59.000Z",
+                "slug": "uday-nda-foundation-2-0-2026-978363",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2026-08-09T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "NDA",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "BATCH_PLUS",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "NDA",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "UDAY NDA FOUNDATION 2.0 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/682b16f2-6b5d-406f-8507-23454d9260a6.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "Defence"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 11th Aug’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 5999,
+                        "total": 4999,
+                        "discount": 17
+                    },
+                    "language": "HINGLISH",
+                    "topTitle": {
+                        "icon": "",
+                        "primaryText": "",
+                        "primaryBold": false,
+                        "secondaryText": "",
+                        "secondaryBold": false,
+                        "iconType": ""
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "isPremium": true,
+                    "fbtPageTitle": "Items in Cart",
+                    "fbtTitle": "PW Recommended Combos",
+                    "isAddonVisible": false,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-08-09T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/682b16f2-6b5d-406f-8507-23454d9260a6.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "examTarget": "Defence",
+                        "target": "NDA",
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "discount": 16.669444907484582,
+                    "previewImage": "68908cfc57393985e8bc34bb",
+                    "previewImageUrl": "cdn5/5eb393ee95fab7468a79d189/ADMIN/cb78204c-e796-4089-a3fb-23435623b05b.png",
+                    "sellingPrice": 4999.2,
+                    "offersCreatedAt": "2025-12-01T04:43:47.117Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "692d1d009f495cd31f0c135d",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/0fa0c57b-03ad-4b81-b46c-23b2c989f315.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "NDA"
+                    ],
+                    "language": "Hinglish",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "For Class 11th (Sci/Arts/Com) Defence Aspirants targeting NDA (II), 2026",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fd45967d9790018241cff",
+                "fomoIcons": [
+                    "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/8df792c4-daa5-4538-9d64-72e25a9c9961.png"
+                ],
+                "link": "https://www.pw.live/study/batches/687a3c90480b37c210e41c6a/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "687df502095257db52962df3",
+            "displayOrder": 19,
+            "typeInfo": {
+                "_id": "687df502095257db52962df3",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "NDA"
+                ],
+                "displayOrder": 19,
+                "name": "UDAY NDA FOUNDATION 2.0 2026 + Arjuna Jee 3.0 2026",
+                "startDate": "2025-08-11T00:00:00.000Z",
+                "endDate": "2026-09-30T23:59:59.999Z",
+                "registrationStartDate": "2025-07-21T00:00:00.000Z",
+                "registrationEndDate": "2026-09-30T18:29:59.000Z",
+                "slug": "uday-nda-foundation-2-0-2026---arjuna-jee-3-0-2026-572321",
+                "class": "11",
+                "examYear": "2025",
+                "classEndDate": "2026-08-09T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "NDA",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "BATCH_PLUS",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "NDA",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "UDAY NDA FOUNDATION 2.0 2026 + Arjuna Jee 3.0 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/3290f143-fbaf-4ffb-8358-9b0fe42c3dfb.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "Defence"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 11th Aug’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 9499,
+                        "total": 7099,
+                        "discount": 25
+                    },
+                    "language": "HINGLISH",
+                    "topTitle": {
+                        "icon": "",
+                        "primaryText": "",
+                        "primaryBold": false,
+                        "secondaryText": "",
+                        "secondaryBold": false,
+                        "iconType": ""
+                    },
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹7099# till 31st Dec",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "isPremium": true,
+                    "fbtPageTitle": "Items in Cart",
+                    "fbtTitle": "PW Recommended Combos",
+                    "isAddonVisible": false,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2026-08-09T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/3290f143-fbaf-4ffb-8358-9b0fe42c3dfb.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "examTarget": "Defence",
+                        "target": "NDA",
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "discount": 15.789030424255188,
+                    "previewImage": "692d1cfe9f495cd31f0c1333",
+                    "previewImageUrl": "cdn1/5eb393ee95fab7468a79d189/02d23fe3-7443-47c7-8998-231ed409be62.png",
+                    "sellingPrice": 7999.2,
+                    "offersCreatedAt": "2025-12-23T05:25:25.237Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "692d1cfe9f495cd31f0c1333",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/02d23fe3-7443-47c7-8998-231ed409be62.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": false,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "11",
+                    "exam": [
+                        "NDA"
+                    ],
+                    "language": "Hinglish",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "(For NDA (II), 2026 & Class 11th JEE Mains/Adv. Aspirants)",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fd45967d9790018241cff",
+                "fomoIcons": [],
+                "link": "https://www.pw.live/study/batches/687df502095257db52962df3/batch-overview"
+            }
+        },
+        {
+            "type": "BATCH",
+            "typeId": "688b0ff0c20137b88a9b8f1d",
+            "displayOrder": 20,
+            "typeInfo": {
+                "_id": "688b0ff0c20137b88a9b8f1d",
+                "isCombo": false,
+                "countryGroup": "IN",
+                "type": "E_BATCH",
+                "status": "Active",
+                "exam": [
+                    "IIT-JEE"
+                ],
+                "displayOrder": 20,
+                "name": "Lakshya KCET Fastrack 2026",
+                "startDate": "2025-09-08T00:00:00.000Z",
+                "endDate": "2026-05-31T23:59:59.999Z",
+                "registrationStartDate": "2025-07-31T00:00:00.000Z",
+                "registrationEndDate": "2026-05-31T18:29:59.000Z",
+                "slug": "lakshya-kcet-fastrack-2026-823217",
+                "class": "12",
+                "examYear": "2025",
+                "classEndDate": "2025-12-30T18:30:00.000Z",
+                "mode": "ONLINE",
+                "relatedHinglishBatchId": null,
+                "relatedMultiLingualBatchId": null,
+                "subExam": "State Exams",
+                "targetSubject": "",
+                "isVernacular": false,
+                "isMultilingual": false,
+                "isHinglish": false,
+                "formId": null,
+                "card": {
+                    "type": "INFINITY",
+                    "darkMode": false,
+                    "imageSize": "LARGE",
+                    "target": "Class 11 + 12 KCET",
+                    "buttonInfo": {
+                        "redirectionPage": "ORDER_SUMMARY",
+                        "buttonText": "Buy Now"
+                    },
+                    "name": "Lakshya KCET Fastrack 2026",
+                    "files": [
+                        {
+                            "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/68cdf02c-404d-4f52-82b6-3b0f3931b5bf.png",
+                            "type": "IMAGE",
+                            "text": ""
+                        }
+                    ],
+                    "descriptionPointers": [
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/69e84802-05f7-4f8f-bfcc-2161c2ad4ffd.svg",
+                            "text": "KCET 2026"
+                        },
+                        {
+                            "image": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/dea97678-a115-48a6-b516-ffd62ce11af9.svg",
+                            "text": "Started on 8th Sep’25",
+                            "postText": "",
+                            "isOngoing": true
+                        }
+                    ],
+                    "features": {},
+                    "carousel": "MANUAL",
+                    "fees": {
+                        "price": 3499,
+                        "total": 999,
+                        "discount": 71
+                    },
+                    "language": "ಕನ್ನಡ",
+                    "topTitle": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/1e7e1e29-9c46-40ff-b6db-2f8df8e2d090.png",
+                        "primaryText": "Multiple plans inside:",
+                        "primaryBold": false,
+                        "secondaryText": "Infinity, Pro",
+                        "secondaryBold": true,
+                        "icontype": "IMAGE"
+                    },
+                    "offeringStrip": {
+                        "icon": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/29cbc6ed-647e-4d57-8306-8de39950e766.png",
+                        "text": "Limited Time Offer: Get it for #₹999# till 2nd Jan",
+                        "gradient": [
+                            "#FD853A",
+                            "#3CCB7F"
+                        ],
+                        "type": "OFFRING"
+                    },
+                    "backgroundImage": ""
+                },
+                "config": {
+                    "isStartDateEnabled": false,
+                    "isEndDateEnabled": false,
+                    "isTeacherNameEnabled": false,
+                    "isVidyapeeth": false,
+                    "enableBatchReferAndEarn": false,
+                    "isFormEnabled": false,
+                    "isSubjective": false,
+                    "showMentor": false,
+                    "isPremium": false,
+                    "fbtPageTitle": "Items in Cart",
+                    "isAddonVisible": false,
+                    "addonsTitle": "Add more items",
+                    "addonsDescription": "Recommended for you",
+                    "classEndDate": "2025-12-30T18:30:00.000Z",
+                    "enableNotes": true,
+                    "enableDpp": true,
+                    "enableDppPdfs": true,
+                    "enableDppVideos": true,
+                    "isAttendanceEnable": false,
+                    "isCardEMIEnable": true,
+                    "isSecondaryScreenEnabled": false,
+                    "isTranscriptionEnabled": false,
+                    "isAIGuruEnabled": false,
+                    "aiGuruOldStepsStepsGenerate": false,
+                    "isAIGuruDPPGenerated": false,
+                    "isStudioXEnabled": false,
+                    "courseValidity": 0,
+                    "card": {
+                        "files": [
+                            {
+                                "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/68cdf02c-404d-4f52-82b6-3b0f3931b5bf.png",
+                                "type": "IMAGE",
+                                "text": ""
+                            }
+                        ],
+                        "examTarget": "KCET 2026",
+                        "target": "Class 11 + 12 KCET",
+                        "descriptionPointers": null,
+                        "backgroundImage": null,
+                        "isOfferingStripEnabled": true
+                    },
+                    "isSPDEnabled": true,
+                    "contentType": [],
+                    "scheduleType": "",
+                    "videoType": "",
+                    "discount": 31.437553586739067,
+                    "previewImage": "694c2242078234d067fea7d4",
+                    "previewImageUrl": "cdn1/5eb393ee95fab7468a79d189/ee4ed087-2f28-4e57-9e50-6a02045ea6f8.png",
+                    "sellingPrice": 999.2,
+                    "offersCreatedAt": "2025-12-24T18:00:14.792Z",
+                    "buyNowEnabled": true
+                },
+                "previewImage": {
+                    "_id": "694c2242078234d067fea7d4",
+                    "name": "file.png",
+                    "baseUrl": "https://d2bps9p1kiy4ka.cloudfront.net/",
+                    "key": "5eb393ee95fab7468a79d189/ee4ed087-2f28-4e57-9e50-6a02045ea6f8.png"
+                },
+                "maxWalletPoints": 0,
+                "isAvailableFromPoints": false,
+                "isBatchClubbing": true,
+                "isBatchPlusEnabled": true,
+                "masterBatchId": null,
+                "isSelfLearning": false,
+                "multilingualStrip": {},
+                "program": {
+                    "class": "12",
+                    "exam": [
+                        "IIT-JEE"
+                    ],
+                    "language": "Kannada",
+                    "_id": "5eb3b1017b1fb86475ec30eb"
+                },
+                "isKhazanaEnabled": false,
+                "isPathshala": false,
+                "courseType": "REGULAR",
+                "markedAsNew": true,
+                "byName": "Targeted Batch for 2026 KCET Aspirants",
+                "meta": [],
+                "ctaText": "BUY NOW",
+                "cohortId": "634fb88abc72420011da2fe4",
+                "fomoIcons": [
+                    "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/14a65eaa-c4ab-45a0-ad60-263e3939476c.png"
+                ],
+                "link": "https://www.pw.live/study/batches/688b0ff0c20137b88a9b8f1d/batch-overview"
+            }
+        }
+    ],
+    "paginate": {
+        "limit": 20,
+        "totalCount": 37
+    }
+}

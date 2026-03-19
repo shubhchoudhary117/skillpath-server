@@ -1,0 +1,1 @@
+export const mobileReg = /^[6-9]\d{9}$/
